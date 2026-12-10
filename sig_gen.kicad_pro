@@ -790,7 +790,7 @@
       "netlist": "",
       "plot": "fab_out/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../../Downloads/sig_gen.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
