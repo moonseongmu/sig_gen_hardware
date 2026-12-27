@@ -1,6 +1,10 @@
 # Software based function generator
 
+For the software that runs on this hardware see this [link](https://github.com/moonseongmu/sig_gen)
+
 PDF schematics are available [here](sig_gen_schematic.pdf). Design notes and component selection rationalisations are [here](design_notes.md).
+
+
 
 todo: 
 - pace gnd test pads futher away
