@@ -7,7 +7,8 @@ PDF schematics are available [here](sig_gen_schematic.pdf). Design notes and com
 
 
 todo: 
-- pace gnd test pads futher away
+- place gnd test pads futher away
+- i2c and spi test points
 - replace power input gate zener resistor with 2k2 resistor
 - add 100nf decoupling to dac60501 power and vref out
 - add pin 1 marker to oscillator
